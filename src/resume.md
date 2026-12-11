@@ -1,6 +1,6 @@
 ---
 layout: base.njk
-title: Resume - James Garside
+title: Resume
 ---
 
 # James Garside
@@ -14,9 +14,36 @@ title: Resume - James Garside
 <details class="role-detail">
 <summary class="role-summary-header">
 <div class="role-header-content">
+  <img src="/assets/logos/nfpa-global-solutions.png" alt="NFPA Global Solutions" class="company-logo">
+  <div class="role-header-text">
+    <strong>IT Manager</strong><br>
+    <span class="company-name">NFPA Global Solutions</span> | North America | Mar 2026 – Present
+  </div>
+</div>
+</summary>
+<div class="role-content">
+
+<p>I'm building enterprise technology from the ground up; everything from setting IT and security strategy for a globally-minded organization, writing the policy, and personally architecting the systems and software the business runs on. Equal parts security manager, full stack DevSecOps engineer, and technology strategist, with a mandate to grow the practice into something that will endure.
+<br><br></p>
+<ul>
+<li>Authored the organization's information security program from scratch: policies, standards, and governance spanning access control, vendor risk, and regulatory compliance<br><br></li>
+<li>Stood up core ITSM and CMDB practices, establishing service delivery, change management, and asset governance across the enterprise<br><br></li>
+<li>Design and ship internal applications and infrastructure, building CI/CD pipelines and infrastructure-as-code to automate secure delivery<br><br></li>
+<li>Own AI strategy and delivery, developing production LLM-backed tools and automation that multiply the capacity of a lean team across the business<br><br></li>
+<li>Lead technology due diligence and post-merger integration for M&amp;A activity, consolidating systems, identities, and toolchains across acquired entities<br><br></li>
+<li>Manage strategic vendor relationships and technology spend, driving platform consolidation and cost efficiency<br><br></li>
+<li>Direct enterprise digital transformation, translating executive strategy into secure, scalable systems<br><br></li>
+</ul>
+
+</div>
+</details>
+
+<details class="role-detail">
+<summary class="role-summary-header">
+<div class="role-header-content">
   <img src="/assets/logos/customer-contact-services.png" alt="Customer Contact Services" class="company-logo">
   <div class="role-header-text">
-    <strong>Interim Director of Information Technology</strong><br>
+    <strong>Director of Information Technology</strong><br>
     <span class="company-name">Customer Contact Services</span> | Minnetonka, MN | Aug 2025 – Jan 2026
   </div>
 </div>

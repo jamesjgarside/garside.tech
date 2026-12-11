@@ -1,11 +1,13 @@
 ---
 layout: base.njk
-title: Now - James Garside
+title: Now
 ---
 # What I'm Doing Now
-*Updated January 26, 2026 from MPLS, MN*
+*Updated December 8th, 2026 from MPLS, MN*
 
-It's a new year and I'm between jobs. While I have some free time for projects, I'm thankful to have flexibility and slower pace while <a href="https://aje.news/csg3li" target="_blank">living under occupation</a>.
+In March I joined NFPA Global Solutions as IT Manager, and the last eight months have been a whirlwind.  I love being able to chart a strategic course, set strategy, and still get hands-on and build things to serve an organization that saves lives.
+
+I shot my first USPSA match using <a href="https://www.youtube.com/watch?v=hnGNClMtvzs" target="_blank" rel="noopener noreferrer"> a Sig that's older than I am.</a> It was a blast to try moving and shooting with iron sights and a DA/SA trigger in 2026. 
 
 ## Creativity
 
@@ -18,90 +20,103 @@ Building this site taught me a lot about 11ty, modern CSS, and privacy-first web
 
 **Current focus:**
 - CSS-only interactive components
-- RSS feed optimization
+- RSS feed optimization and/or a newsletter
 - Performance and accessibility
-- Making content (The hard part!)
 </div>
 </details>
 
 <details class="learning-detail">
 <summary class="learning-summary">
-<strong>Finishing Home Improvement Projects</strong>
+<strong>LoRa & Mesh Networking</strong>
 </summary>
 <div class="learning-content">
-With cold weather outside and the house to myself, I've been cleaning and organizing inside.
+Getting into long-range, low-power radio.  I wish I started this earlier. I got a T-Deck for Christmas last year, and my old job had LOS to the roof of our home, so it would have been great to put a repeater up.  There are <a href="https://www.youtube.com/watch?v=W_F4rEaRduk" target="_blank" rel="noopener noreferrer">plenty</a> of <a href="https://www.youtube.com/watch?v=yAmINEghCOc" target="_blank" rel="noopener noreferrer">guides</a> on building out solar LoRa mesh nodes for resilient, infrastructure-free messaging that keeps working when everything else doesn't. The inexpensive landscape light I picked up at Menards is still in one piece.
 
 **Current focus:**
-- Cooking meals, developing recipes and organizing the kitchen
-- New paneling, trim, and paint on our 3-season porch
-- Drywall repair and paint throughout
+- Solar-powered mesh nodes
+- Range testing and antenna tuning
 </div>
 </details>
 
-## Consumption
+## Tinkering
 
-<!-- Reading/Watching Grid -->
+<details class="learning-detail">
+<summary class="learning-summary">
+<strong>Private LTE</strong>
+</summary>
+<div class="learning-content">
+Standing up a private LTE network to learn the cellular stack hands-on and cover the gaps where WiFi and the carriers fall short.
+
+**Current focus:**
+- Core network and SIM provisioning
+- Coverage and hardware experiments
+</div>
+</details>
+
+<details class="learning-detail">
+<summary class="learning-summary">
+<strong>Home Automation: HomeKit → Home Assistant</strong>
+</summary>
+<div class="learning-content">
+Migrating the house off HomeKit and onto Home Assistant.  Trading the walled garden for local control, better automation, and a setup that doesn't compromise. 
+
+**Current focus:**
+- Re-onboarding devices to a local-first setup
+- Rebuilding automations and dashboards
+- Keeping the household running through the switch
+</div>
+</details>
+
+## Now Playing
+
+<!-- Books / Movies / TV -->
 <div class="media-clean-grid">
   <div class="media-cover-item">
-    <img src="/assets/covers/reading-1.jpg" alt="Cover of Didion and Babitz by Lili Anolik" class="grid-cover reading-cover" 
+    <img src="/assets/covers/poster-1.jpg" alt="Cover of Didion and Babitz by Lili Anolik" class="grid-cover reading-cover" 
          data-title="Didion & Babitz" 
          data-author="by Lili Anolik" 
-         data-blurb="I could do without the author inserting herself into the story so much, but as a cultural study it's effective. Read <i>Slouching Towards Bethlehem</i> and <i>
+         data-blurb="Aces the Bechdel test. Read <i>Slouching Towards Bethlehem</i> and <i>
 Eve's Hollywood</i> instead of this if you haven't.">
   </div>
   
   <div class="media-cover-item">
-    <img src="/assets/covers/reading-2.jpg" alt="Cover of Class by Paul Fussell" class="grid-cover reading-cover" 
+    <img src="/assets/covers/poster-2.jpg" alt="Cover of Class by Paul Fussell" class="grid-cover reading-cover" 
          data-title="Class: A Guide Through the American Status System" 
          data-author="by Paul Fussell" 
-         data-blurb="This is a dated examination of class in the US packed with snobbery and snark. Fun to reflect how some class distinctions have completely changed and others are more relevant than ever.">
+         data-blurb="This is a dated examination of class in the US. Fun to reflect how technology, fashion, and macroeconomics have changed or eliminated the visible markers of class position, and how others are more relevant than ever.">
   </div>
   
   <div class="media-cover-item">
-    <img src="/assets/covers/reading-3.jpg" alt="Current watch" class="grid-cover reading-cover" 
-         data-title="Succession" 
-         data-author="Season 4" 
-         data-blurb="Loved the series finale. The entire fourth season felt appropriately chaotic and rushed. Why shouldn't it? Having grown up without siblings around, the Roy children's dynamics are my favorite.">
+    <img src="/assets/covers/poster-3.jpg" alt="Dig (2026) key art: Amy Poehler and cast peering out of an archaeological dig site" class="grid-cover reading-cover" 
+         data-title="Dig" 
+         data-author="Peacock, Season 1" 
+         data-blurb="Enjoying this as a silly show. It's like a live action cartoon and the 30 Rock/Parks&Rec lineage is all over it (in a good way.)">
   </div>
   
   <div class="media-cover-item">
-    <div class="placeholder-cover reading-cover" 
-         data-title="Coming Soon" 
-         data-author="Placeholder" 
-         data-blurb="More reading and watching to come...">+</div>
+    <img src="/assets/covers/poster-4.jpg" alt="Cover of The Velvet Rage by Alan Downs" class="grid-cover reading-cover" 
+         data-title="The Velvet Rage" 
+         data-author="by Alan Downs" 
+         data-blurb="Just getting started on this one. It came highly recommended and I'm setting aside my distrust of clinical psychologists to give this a chance.">
   </div>
 </div>
 
 <div id="media-info-display" class="media-info-display"></div>
 
-<!-- Listening Grid -->
+<!-- Albums -->
 <div class="media-clean-grid">
   <div class="media-cover-item">
-    <img src="/assets/covers/listening-1.jpg" alt="Current listen 1" class="grid-cover listening-cover" 
-         data-title="Don't be Dumb" 
-         data-author="by ASAP Rocky" 
-         data-blurb="Peak Dad Rap. I don't care if this confirms my metamorphosis into an old head, this record is fantastic and it's better than anything that came out last year. It's not only old sounds for fan service, Rocky keeps pushing the artistic envelope on every album.">
+    <img src="/assets/covers/album-1.jpg" alt="Stadium Arcadium album cover by Red Hot Chili Peppers" class="grid-cover listening-cover" 
+         data-title="Stadium Arcadium" 
+         data-author="by Red Hot Chili Peppers" 
+         data-blurb="Picking this up after a long time away. I wore out all four LPs of this album on vinyl and then my toddler chimed in from the backseat that the <a href='https://youtu.be/wNvOUkRTkz8?t=301' target='_blank' rel='noopener noreferrer'>outro guitars</a> we were hearing reminded him of the <a href='https://youtu.be/xA8Jn-mMfk4' target='_blank' rel='noopener noreferrer'>Space Ghost song</a>.">
   </div>
   
   <div class="media-cover-item">
-    <img src="/assets/covers/listening-2.jpg" alt="Current listen 2" class="grid-cover listening-cover" 
-         data-title="KPop Demon Hunters (Soundtrack from the Netflix Film)" 
-         data-author="by Various Artists" 
-         data-blurb="I'm sick of hearing it. My family won't stop playing it. I heard &quot;Golden&quot; while shopping at a retailer the other day and thought I was hallucinating.">
-  </div>
-  
-  <div class="media-cover-item">
-    <div class="placeholder-cover listening-cover" 
-         data-title="Coming Soon" 
-         data-author="Placeholder" 
-         data-blurb="More music to come...">+</div>
-  </div>
-  
-  <div class="media-cover-item">
-    <div class="placeholder-cover listening-cover" 
-         data-title="Coming Soon" 
-         data-author="Placeholder" 
-         data-blurb="More music to come...">+</div>
+    <img src="/assets/covers/album-2.jpg" alt="NITROUS album cover by Don Toliver" class="grid-cover listening-cover" 
+         data-title="NITROUS" 
+         data-author="by Don Toliver" 
+         data-blurb="Incredible. Don Toliver is an elder statesman of the little-voice-rapping cohort and it shows. Great musicality, catchy hooks with new sounds over deep references.">
   </div>
 </div>
 

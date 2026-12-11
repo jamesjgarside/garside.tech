@@ -574,9 +574,10 @@ footer ul {
 }
 
 /* Alternative media grid without tooltips */
+/* Fixed 4-up: cells shrink to fit the width and never wrap to a new row */
 .media-clean-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: var(--spacing);
   margin: calc(var(--spacing) * 1.5) 0;
 }
@@ -784,9 +785,14 @@ footer ul {
     height: 60px;
   }
   
-  .media-simple-grid,
-  .media-clean-grid {
+  .media-simple-grid {
     grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+  }
+
+  /* keep the 4-up media grid from wrapping on mobile; tighten the gap so
+     four covers still fit and shrink together on small screens */
+  .media-clean-grid {
+    gap: calc(var(--spacing) * 0.5);
   }
   
   .media-info-panel {

@@ -12,6 +12,10 @@ _site/
 .DS_Store
 Thumbs.db
 
+# Claude Code
+CLAUDE.md
+.claude/
+
 # Editor files
 .vscode/
 .idea/
