@@ -5,9 +5,9 @@ title: Now
 # What I'm Doing Now
 *Updated December 8th, 2026 from MPLS, MN*
 
-In March I joined NFPA Global Solutions as IT Manager, and the last eight months have been a whirlwind.  I love being able to chart a strategic course, set strategy, and still get hands-on and build things to serve an organization that saves lives.
+In March I joined NFPA Global Solutions as IT Manager, and the last eight months have been a whirlwind.  I've worked in compliance-heavy industries before, but this one (testing, inspection, and certification) is a different animal: laboratory tech, in particular is fun.  It feels good to use my powers for good and serve an organization that saves lives.
 
-I shot my first USPSA match using <a href="https://www.youtube.com/watch?v=hnGNClMtvzs" target="_blank" rel="noopener noreferrer"> a Sig that's older than I am.</a> It was a blast to try moving and shooting with iron sights and a DA/SA trigger in 2026. 
+I shot my first USPSA match using <a href="https://www.youtube.com/watch?v=hnGNClMtvzs" target="_blank" rel="noopener noreferrer">a Sig that's older than I am.</a> It was a blast to try moving and shooting with iron sights and a DA/SA trigger in 2026. 
 
 ## Creativity
 
@@ -25,20 +25,20 @@ Building this site taught me a lot about 11ty, modern CSS, and privacy-first web
 </div>
 </details>
 
+## Tinkering
+
 <details class="learning-detail">
 <summary class="learning-summary">
 <strong>LoRa & Mesh Networking</strong>
 </summary>
 <div class="learning-content">
-Getting into long-range, low-power radio.  I wish I started this earlier. I got a T-Deck for Christmas last year, and my old job had LOS to the roof of our home, so it would have been great to put a repeater up.  There are <a href="https://www.youtube.com/watch?v=W_F4rEaRduk" target="_blank" rel="noopener noreferrer">plenty</a> of <a href="https://www.youtube.com/watch?v=yAmINEghCOc" target="_blank" rel="noopener noreferrer">guides</a> on building out solar LoRa mesh nodes for resilient, infrastructure-free messaging that keeps working when everything else doesn't. The inexpensive landscape light I picked up at Menards is still in one piece.
+Getting into long-range, low-power radio.  I wish I'd started this earlier. I got a T-Deck for Christmas last year, and my old job had LOS to the roof of our home, so it would have been great to put a repeater up.  There are <a href="https://www.youtube.com/watch?v=W_F4rEaRduk" target="_blank" rel="noopener noreferrer">plenty</a> of <a href="https://www.youtube.com/watch?v=yAmINEghCOc" target="_blank" rel="noopener noreferrer">guides</a> on building out solar LoRa mesh nodes for resilient, infrastructure-free messaging that keeps working when everything else doesn't. The inexpensive landscape light I picked up at Menards is still in one piece.
 
 **Current focus:**
 - Solar-powered mesh nodes
 - Range testing and antenna tuning
 </div>
 </details>
-
-## Tinkering
 
 <details class="learning-detail">
 <summary class="learning-summary">
@@ -90,7 +90,7 @@ Eve's Hollywood</i> instead of this if you haven't.">
     <img src="/assets/covers/poster-3.jpg" alt="Dig (2026) key art: Amy Poehler and cast peering out of an archaeological dig site" class="grid-cover reading-cover" 
          data-title="Dig" 
          data-author="Peacock, Season 1" 
-         data-blurb="Enjoying this as a silly show. It's like a live action cartoon and the 30 Rock/Parks&Rec lineage is all over it (in a good way.)">
+         data-blurb="Enjoying this as a silly show. It's like a live action cartoon and the 30 Rock/Parks &amp; Rec lineage is all over it (in a good way).">
   </div>
   
   <div class="media-cover-item">
@@ -109,7 +109,7 @@ Eve's Hollywood</i> instead of this if you haven't.">
     <img src="/assets/covers/album-1.jpg" alt="Stadium Arcadium album cover by Red Hot Chili Peppers" class="grid-cover listening-cover" 
          data-title="Stadium Arcadium" 
          data-author="by Red Hot Chili Peppers" 
-         data-blurb="Picking this up after a long time away. I wore out all four LPs of this album on vinyl and then my toddler chimed in from the backseat that the <a href='https://youtu.be/wNvOUkRTkz8?t=301' target='_blank' rel='noopener noreferrer'>outro guitars</a> we were hearing reminded him of the <a href='https://youtu.be/xA8Jn-mMfk4' target='_blank' rel='noopener noreferrer'>Space Ghost song</a>.">
+         data-blurb="Picking this up after a long time away. Years after all the memories and associations from wearing out all four LPs of this album on vinyl, my toddler chimed in from the backseat to say the <a href='https://youtu.be/wNvOUkRTkz8?t=301' target='_blank' rel='noopener noreferrer'>outro guitars</a> we were hearing reminded him of the <a href='https://youtu.be/xA8Jn-mMfk4' target='_blank' rel='noopener noreferrer'>Space Ghost song</a>.">
   </div>
   
   <div class="media-cover-item">
@@ -117,6 +117,20 @@ Eve's Hollywood</i> instead of this if you haven't.">
          data-title="NITROUS" 
          data-author="by Don Toliver" 
          data-blurb="Incredible. Don Toliver is an elder statesman of the little-voice-rapping cohort and it shows. Great musicality, catchy hooks with new sounds over deep references.">
+  </div>
+  
+  <div class="media-cover-item">
+    <img src="/assets/covers/album-3.jpg" alt="Ultraviolence album cover by Lana Del Rey" class="grid-cover listening-cover" 
+         data-title="Ultraviolence" 
+         data-author="by Lana Del Rey" 
+         data-blurb="Revisiting this one. I didn't know at the time that Dan Auerbach played on it.">
+  </div>
+  
+  <div class="media-cover-item">
+    <img src="/assets/covers/album-4.jpg" alt="Don't Be Dumb album cover by A$AP Rocky, art by Tim Burton" class="grid-cover listening-cover" 
+         data-title="Don't Be Dumb" 
+         data-author="by A$AP Rocky" 
+         data-blurb="Still in heavy rotation after 12 months.  It's not only old sounds for fan service, Rocky keeps pushing the artistic envelope on every album. I really like &quot;The End&quot;.">
   </div>
 </div>
 
